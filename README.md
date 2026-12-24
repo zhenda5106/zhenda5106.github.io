@@ -5,14 +5,15 @@ A static, multi-page academic website built with HTML and CSS for GitHub Pages. 
 ## Pages
 
 - `index.html`: profile image, identity, and introduction.
-- `academics.html`: education, coursework, guided study, independent reading and summer research plans.
-- `interests.html`: personal interests and developing research interests in physics.
-- `projects.html`: double pendulum simulation and Research Paper Production Assistant.
+- `academics.html`: education, coursework, guided study and independent reading.
+- `interests.html`: personal hobbies.
+- `research.html`: developing research interests, summer research plans and projects.
+- `projects.html`: redirect to the Projects section of Research for existing links.
 - `cv.html`: view or download the one-page academic CV.
 - `contact.html`: university email and existing GitHub profile.
 - `style.css`: shared layout, typography, navigation, and responsive styles.
 
-Open `index.html` directly in your browser. Internal page and asset links are relative and work locally and on GitHub Pages. Each page contains the same navigation, with `aria-current="page"` indicating the active link.
+Open `index.html` directly in your browser. Internal page and asset links are relative and work locally and on GitHub Pages. Each of the six main pages contains the same navigation, with `aria-current="page"` indicating the active link.
 
 ## Projects
 
@@ -22,4 +23,4 @@ The [Double Pendulum Numerical Simulation](https://github.com/zhenda5106/double-
 
 ## GitHub Pages
 
-Keep the six HTML pages, `style.css`, `.nojekyll`, and assets in the published directory. The `.nojekyll` file tells GitHub Pages to serve files directly instead of transforming them with Jekyll. No simulation project directory or website build workflow is necessary.
+Keep the six main HTML pages, the legacy redirect, `style.css`, `.nojekyll`, and assets in the published directory. The `.nojekyll` file tells GitHub Pages to serve files directly instead of transforming them with Jekyll. No simulation project directory or website build workflow is necessary.
