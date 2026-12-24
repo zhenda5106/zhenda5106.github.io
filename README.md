@@ -5,8 +5,8 @@ A static, multi-page academic website built with HTML and CSS for GitHub Pages. 
 ## Pages
 
 - `index.html`: profile image, identity, and introduction.
-- `academics.html`: university, faculty, college, intended programs, current coursework, and explicitly planned Winter 2027 courses.
-- `interests.html`: developing interests and reading notes on geometric duality and liquid xenon detectors.
+- `academics.html`: education, coursework, guided study, independent reading and summer research plans.
+- `interests.html`: personal interests and developing research interests in physics.
 - `projects.html`: double pendulum simulation and Research Paper Production Assistant.
 - `cv.html`: view or download the one-page academic CV.
 - `contact.html`: university email and existing GitHub profile.

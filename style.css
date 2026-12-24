@@ -1,11 +1,11 @@
 /* Shared typography and layout for the static academic website. */
 :root {
     color-scheme: light;
-    --accent: #12675f;
-    --ink: #162e39;
-    --text: #24282d;
-    --muted: #5a6068;
-    --line: #d6d9d3;
+    --accent: #262626;
+    --ink: #141414;
+    --text: #292929;
+    --muted: #595959;
+    --line: #dedede;
     --serif: Georgia, 'Times New Roman', serif;
 }
 
@@ -15,7 +15,7 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background: #faf9f5;
+    background: #ffffff;
     color: var(--text);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1rem;
@@ -46,18 +46,17 @@ nav a:hover, nav a[aria-current='page'] { color: var(--ink); border-bottom-color
 nav a[aria-current='page'] { font-weight: 600; }
 .eyebrow { color: var(--muted); text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; font-weight: 600; margin: 0 0 1.25rem; }
 .secondary { color: var(--muted); }
-.text-link { display: inline-block; font-size: .875rem; text-decoration: none; border-bottom: 1px solid #abbdd2; padding-bottom: .1rem; }
+.text-link { display: inline-block; font-size: .875rem; text-decoration: none; border-bottom: 1px solid #aaaaaa; padding-bottom: .1rem; }
 .text-link:hover { border-bottom-color: var(--ink); }
 
 /* Home: supplied image retains its original square aspect ratio. */
 .home-profile { display: grid; grid-template-columns: 350px minmax(0, 1fr); gap: 64px; padding-top: 76px; align-items: start; }
-.profile-image { width: 350px; border-radius: 48% 48% 4px 4px; }
+.profile-image { width: 350px; border-radius: 6px; }
 .profile-copy h1 { margin-bottom: .25rem; }
 .alternate-name { color: var(--muted); font-size: .9375rem; margin: 0 0 .8rem; }
 .identity { color: var(--ink); font-size: 1rem; margin: 0 0 2rem; }
 .about h2 { font-size: 1.35rem; margin-bottom: .7rem; }
 .about p { line-height: 1.9; }
-.profile-links { display: flex; flex-wrap: wrap; gap: .8rem 1.8rem; margin-top: 1.5rem; }
 
 /* Interior pages share the same headings and restrained section rules. */
 .page-heading { padding: 64px 0 38px; }
@@ -65,6 +64,7 @@ nav a[aria-current='page'] { font-weight: 600; }
 .page-intro { max-width: 760px; margin: 1.5rem 0 0; }
 .content-section { display: grid; grid-template-columns: 235px minmax(0, 1fr); gap: 3.5rem; border-top: 1px solid var(--line); padding: 32px 0; }
 .content-section h2 { font-size: 1.4rem; }
+.section-body > h3:not(:first-child) { margin-top: 1.8rem; }
 .section-body p:last-child { margin-bottom: 0; }
 .course-list { list-style: none; padding: 0; margin: 0; }
 .course-list li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; padding: .45rem 0; }
@@ -81,7 +81,7 @@ nav a[aria-current='page'] { font-weight: 600; }
 .contact-list { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: .6rem 1rem; margin: 0; }
 .contact-list dt { color: var(--muted); }
 .contact-list dd { margin: 0; overflow-wrap: anywhere; }
-.contact-list a { text-decoration-color: #abbdd2; }
+.contact-list a { text-decoration-color: #aaaaaa; }
 .site-footer { display: flex; justify-content: space-between; gap: 1.5rem; padding: 23px 0 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8125rem; }
 .site-footer a { font-size: .875rem; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
@@ -89,20 +89,17 @@ nav a[aria-current='page'] { font-weight: 600; }
 .wordmark { font: bold 1.4rem var(--serif); letter-spacing: -.04em; }
 .eyebrow, nav a[aria-current='page'], .course-code { color: var(--accent); }
 .eyebrow { display: flex; align-items: center; gap: .9rem; }
-.eyebrow::before { content: ""; width: 32px; height: 2px; background: currentColor; }
 .portrait { width: fit-content; position: relative; margin: 12px auto 24px; }
-.portrait::after { content: ""; position: absolute; inset: -10px 9px 10px -9px; border: 1px solid #72968c; border-radius: 48% 48% 4px 4px; }
 .profile-copy h1 { font-size: clamp(2.7rem, 5.4vw, 4.8rem); letter-spacing: -.055em; }
 .alternate-name { font: italic 1.3rem var(--serif); color: var(--accent); }
 .about { border-top: 1px solid var(--line); padding-top: 1.3rem; }
 .about p, .section-body p, .project-description p { line-height: 1.7; }
-.profile-links { align-items: center; }
 .button { display: inline-block; background: var(--accent); color: white; padding: .65rem 1.2rem; border-radius: 5px; font-size: .95rem; text-decoration: none; }
 .button:hover { background: var(--ink); }
 .simple-content { max-width: 680px; }
 .simple-content .button { margin: .5rem 1.4rem .5rem 0; }
 .content-section h2, .project h2 { color: var(--accent); }
-.project-development { align-self: start; background: #edf1eb; padding: 1.5rem; border-left: 2px solid #72968c; color: #394c50; }
+.project-development { align-self: start; background: #f6f6f6; padding: 1.5rem; border-left: 2px solid #999999; color: #404040; }
 .project-development h3 { color: var(--accent); }
 .project-development p:last-child { margin-bottom: 0; }
 .comparison { border-top: 1px solid var(--line); padding-top: 1.5rem; }
