@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Student computational physics projects by Ziyang Huang, including a double pendulum numerical simulation.">
+    <meta name="description" content="Ziyang Huang’s computational physics learning projects on energy drift in a double pendulum and switching time in a laser shutter model.">
     <meta name="theme-color" content="#002A5C">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Projects | Ziyang Huang">
-    <meta property="og:description" content="Student computational physics projects by Ziyang Huang, including a double pendulum numerical simulation.">
+    <meta property="og:description" content="Ziyang Huang’s computational physics learning projects on energy drift in a double pendulum and switching time in a laser shutter model.">
     <meta property="og:url" content="https://zhenda5106.github.io/projects.html">
     <title>Projects | Ziyang Huang</title>
     <link rel="stylesheet" href="style.css">
@@ -31,7 +31,6 @@
             <p class="eyebrow">Learning through computation</p>
             <h1 id="page-title">Projects</h1>
         </header>
-        <!-- Add future projects as additional article elements. -->
         <article class="project" aria-labelledby="pendulum-title">
             <div class="project-description">
                 <h2 id="pendulum-title">Double Pendulum<br class="desktop-break"> Numerical Simulation</h2>
@@ -43,6 +42,28 @@
                 <h3 id="development-title">Development Note</h3>
                 <p>This project was developed with substantial AI-assisted coding using Codex. I understand the main numerical results and use the project as a structured way to learn the underlying physics, numerical methods, and programming. I am currently working toward being able to explain and extend the derivation and implementation independently.</p>
                 <p>The observed divergence of nearby trajectories demonstrates sensitivity to initial conditions, but by itself does not constitute a formal measurement of chaos or a Lyapunov exponent.</p>
+            </aside>
+            <div class="comparison">
+                <h3>How much does the energy drift?</h3>
+                <p>In a separate exercise, I compared two ways to integrate the equations of motion for a frictionless double pendulum. Its total energy should stay constant, so I tracked the largest absolute change from the initial energy over 30 seconds.</p>
+                <ul>
+                    <li>Fixed-step RK4 with a 0.02 s step reached a maximum deviation of 0.0664 J.</li>
+                    <li>Adaptive DOP853 with relative and absolute tolerances of 10<sup>−10</sup> and 10<sup>−12</sup> reached 4.39 × 10<sup>−8</sup> J.</li>
+                </ul>
+                <p>DOP853 used 22,355 evaluations of the equations of motion, compared with 6,000 for RK4. The next question I want to explore is how the energy errors compare at a similar computational cost.</p>
+            </div>
+        </article>
+        <article class="project" aria-labelledby="shutter-title">
+            <div class="project-description">
+                <h2 id="shutter-title">A Mechanical Shutter for a Gaussian Laser Beam</h2>
+                <p>How long does it take a shutter to reduce transmitted power from 80% to 20%? I explored this question with a model of a straight, opaque edge moving across a Gaussian beam at constant speed.</p>
+                <p>In this model, doubling the beam radius doubles the switching time. Doubling the blade speed halves it. For a beam radius of 0.25 mm and a blade speed of 1 m/s, the predicted switching time is about 0.21 ms.</p>
+                <p class="secondary technologies">Python · Gaussian beams</p>
+            </div>
+            <aside class="project-development" aria-labelledby="model-title">
+                <h3 id="model-title">Model assumptions</h3>
+                <p>The beam radius is measured where the intensity falls to 1/e² of its peak. The calculation covers only the time the edge takes to cross the two transmission thresholds. It excludes the delay between a control signal and the start of blade motion.</p>
+                <p>Codex assisted with the code and documentation. The values are model predictions. Experimental validation is outside the scope of this exercise.</p>
             </aside>
         </article>
     </main>

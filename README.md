@@ -6,17 +6,17 @@ A static, multi-page academic website built with HTML and CSS for GitHub Pages. 
 
 - `index.html`: profile image, identity, and introduction.
 - `academics.html`: university, faculty, college, intended programs, current coursework, and explicitly planned Winter 2027 courses.
-- `interests.html`: three levels of developing interests and long-term learning goals, rather than established research specialties.
-- `projects.html`: double-pendulum project, AI-assisted development disclosure, and external GitHub repository link.
+- `interests.html`: developing interests and reading notes on geometric duality and liquid xenon detectors.
+- `projects.html`: double pendulum and laser shutter simulations with AI assistance disclosed.
 - `cv.html`: CV coming soon notice.
 - `contact.html`: university email and existing GitHub profile.
 - `style.css`: shared layout, typography, navigation, and responsive styles.
 
 Open `index.html` directly in your browser. Internal page and asset links are relative and work locally and on GitHub Pages. Each page contains the same navigation, with `aria-current="page"` indicating the active link.
 
-## Project
+## Projects
 
-The simulation is maintained in the separate [Double Pendulum Numerical Simulation repository](https://github.com/zhenda5106/double-pendulum-simulation). This website only links to that repository and does not require any of its source files, figures, or Python dependencies. The project link opens in a new tab with `rel="noopener noreferrer"`. The Development Note explicitly discloses substantial AI-assisted coding using Codex, describes the project as a structured learning activity, and explains the ongoing goal of understanding and extending the derivation and implementation independently. A limitation clarifies that nearby trajectory divergence alone does not formally measure chaos or a Lyapunov exponent.
+The [Double Pendulum Numerical Simulation](https://github.com/zhenda5106/double-pendulum-simulation) uses substantial AI-assisted coding with Codex. A separate exercise compares energy drift for RK4 and DOP853. The laser shutter model explores how beam radius and blade speed affect switching time. Codex assisted with its code and documentation.
 
 ## GitHub Pages
 
