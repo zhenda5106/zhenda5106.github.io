@@ -8,7 +8,7 @@ A static, multi-page academic website built with HTML and CSS for GitHub Pages. 
 - `academics.html`: university, faculty, college, intended programs, current coursework, and explicitly planned Winter 2027 courses.
 - `interests.html`: developing interests and reading notes on geometric duality and liquid xenon detectors.
 - `projects.html`: double pendulum and laser shutter simulations with AI assistance disclosed.
-- `cv.html`: CV coming soon notice.
+- `cv.html`: view or download the one-page academic CV.
 - `contact.html`: university email and existing GitHub profile.
 - `style.css`: shared layout, typography, navigation, and responsive styles.
 
