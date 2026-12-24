@@ -7,7 +7,7 @@ A static, multi-page academic website built with HTML and CSS for GitHub Pages. 
 - `index.html`: profile image, identity, and introduction.
 - `academics.html`: university, faculty, college, intended programs, current coursework, and explicitly planned Winter 2027 courses.
 - `interests.html`: developing interests and reading notes on geometric duality and liquid xenon detectors.
-- `projects.html`: double pendulum and laser shutter simulations with AI assistance disclosed.
+- `projects.html`: double pendulum simulation and Research Paper Production Assistant.
 - `cv.html`: view or download the one-page academic CV.
 - `contact.html`: university email and existing GitHub profile.
 - `style.css`: shared layout, typography, navigation, and responsive styles.
@@ -16,7 +16,9 @@ Open `index.html` directly in your browser. Internal page and asset links are re
 
 ## Projects
 
-The [Double Pendulum Numerical Simulation](https://github.com/zhenda5106/double-pendulum-simulation) uses substantial AI-assisted coding with Codex. A separate exercise compares energy drift for RK4 and DOP853. The laser shutter model explores how beam radius and blade speed affect switching time. Codex assisted with its code and documentation.
+The [Double Pendulum Numerical Simulation](https://github.com/zhenda5106/double-pendulum-simulation) uses substantial AI-assisted coding with Codex. A separate exercise compares energy drift for RK4 and DOP853.
+
+[Research Paper Production Assistant](https://github.com/zhenda5106/research-paper-production-assistant) organizes existing AI skills for reading, analysis, writing and presentations. Some components are restricted to noncommercial use.
 
 ## GitHub Pages
 

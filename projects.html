@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ziyang Huang’s computational physics learning projects on energy drift in a double pendulum and switching time in a laser shutter model.">
+    <meta name="description" content="Ziyang Huang’s double pendulum simulation and Research Paper Production Assistant, a toolkit for reading and writing scientific papers.">
     <meta name="theme-color" content="#faf9f5">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Projects | Ziyang Huang">
-    <meta property="og:description" content="Ziyang Huang’s computational physics learning projects on energy drift in a double pendulum and switching time in a laser shutter model.">
+    <meta property="og:description" content="Ziyang Huang’s double pendulum simulation and Research Paper Production Assistant, a toolkit for reading and writing scientific papers.">
     <meta property="og:url" content="https://zhenda5106.github.io/projects.html">
     <title>Projects | Ziyang Huang</title>
     <link rel="stylesheet" href="style.css?v=2">
@@ -28,7 +28,7 @@
     <main id="main" tabindex="-1">
 
         <header class="page-heading">
-            <p class="eyebrow">Learning through computation</p>
+            <p class="eyebrow">Physics and research tools</p>
             <h1 id="page-title">Projects</h1>
         </header>
         <article class="project" aria-labelledby="pendulum-title">
@@ -53,17 +53,17 @@
                 <p>DOP853 used 22,355 evaluations of the equations of motion, compared with 6,000 for RK4. The next question I want to explore is how the energy errors compare at a similar computational cost.</p>
             </div>
         </article>
-        <article class="project" aria-labelledby="shutter-title">
+        <article class="project" aria-labelledby="toolkit-title">
             <div class="project-description">
-                <h2 id="shutter-title">A Mechanical Shutter for a Gaussian Laser Beam</h2>
-                <p>How long does it take a shutter to reduce transmitted power from 80% to 20%? I explored this question with a model of a straight, opaque edge moving across a Gaussian beam at constant speed.</p>
-                <p>In this model, doubling the beam radius doubles the switching time. Doubling the blade speed halves it. For a beam radius of 0.25 mm and a blade speed of 1 m/s, the predicted switching time is about 0.21 ms.</p>
-                <p class="secondary technologies">Python · Gaussian beams</p>
+                <h2 id="toolkit-title">Research Paper Production Assistant</h2>
+                <p>While learning to write scientific papers, I kept switching between repositories to find tools for different tasks. I brought them together so I could read a paper, check an analysis or prepare slides for a lab meeting from one place.</p>
+                <p class="secondary technologies">Python · AI skills · Research workflows</p>
+                <a class="text-link" href="https://github.com/zhenda5106/research-paper-production-assistant" target="_blank" rel="noopener noreferrer" aria-label="View Research Paper Production Assistant on GitHub">View on GitHub →</a>
             </div>
-            <aside class="project-development" aria-labelledby="model-title">
-                <h3 id="model-title">Model assumptions</h3>
-                <p>The beam radius is measured where the intensity falls to 1/e² of its peak. The calculation covers only the time the edge takes to cross the two transmission thresholds. It excludes the delay between a control signal and the start of blade motion.</p>
-                <p>Codex assisted with the code and documentation. The values are model predictions. Experimental validation is outside the scope of this exercise.</p>
+            <aside class="project-development" aria-labelledby="contribution-title">
+                <h3 id="contribution-title">My contribution</h3>
+                <p>I organized existing AI skills into a toolkit with a shared starting point. Users can run a single skill or follow a preset sequence of tasks.</p>
+                <p>The original authors retain credit for their skills. Some components are restricted to noncommercial use.</p>
             </aside>
         </article>
     </main>
