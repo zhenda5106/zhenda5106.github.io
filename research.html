@@ -43,7 +43,7 @@
             <h2 id="plans-title">Upcoming research</h2>
             <div class="section-body">
                 <h3>Summer 2027 · Confirmed</h3>
-                <p>I will spend the summer at Shanghai Jiao Tong University conducting undergraduate research under the supervision of <a href="https://www.physics.sjtu.edu.cn/en/jsml/xiaomengjiao.html">Associate Professor Mengjiao Xiao</a>.</p>
+                <p>I will conduct undergraduate research at Shanghai Jiao Tong University under the supervision of <a href="https://www.physics.sjtu.edu.cn/en/jsml/xiaomengjiao.html">Associate Professor Mengjiao Xiao</a>.</p>
             </div>
         </section>
         <section id="projects" aria-labelledby="projects-title">
@@ -51,7 +51,8 @@
             <article class="project" aria-labelledby="pendulum-title">
                 <div class="project-description">
                     <h3 id="pendulum-title">Double Pendulum<br class="desktop-break"> Numerical Simulation</h3>
-                    <p>A computational learning project exploring the nonlinear dynamics of a double pendulum through numerical integration, energy checks, sensitivity to nearby initial conditions, and trajectory visualization.</p>
+                    <p>I used SciPy’s DOP853 solver to simulate a frictionless double pendulum released from rest. Each arm was 1 m long and each bob had a mass of 1 kg. I measured both angles from the downward vertical and kept the lower arm’s initial angle at −10°. Between runs, I changed the upper arm’s initial angle from 120° to 120.01°.</p>
+                    <p>In the example run, the lower bobs started about 0.17 mm apart and ended up 1.16 m apart. The final separation depends on the numerical settings, so I also checked how well the simulation conserved energy.</p>
                     <p class="secondary technologies">Python · NumPy · SciPy · Matplotlib</p>
                     <a class="text-link" href="https://github.com/zhenda5106/double-pendulum-simulation" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
                 </div>
@@ -67,7 +68,7 @@
                         <li>Fixed-step RK4 with a 0.02 s step reached a maximum deviation of 0.0664 J.</li>
                         <li>Adaptive DOP853 with relative and absolute tolerances of 10<sup>−10</sup> and 10<sup>−12</sup> reached 4.39 × 10<sup>−8</sup> J.</li>
                     </ul>
-                    <p>DOP853 used 22,355 evaluations of the equations of motion, compared with 6,000 for RK4. The next question I want to explore is how the energy errors compare at a similar computational cost.</p>
+                    <p>DOP853 used 22,355 evaluations of the equations of motion, compared with 6,000 for RK4. I’d like to compare the errors again with a similar number of evaluations for each method. Even a small energy error can leave uncertainty about the pendulum’s position after 30 seconds.</p>
                 </div>
             </article>
             <article class="project" aria-labelledby="toolkit-title">
@@ -79,7 +80,7 @@
                 </div>
                 <aside class="project-development" aria-labelledby="contribution-title">
                     <h4 id="contribution-title">My contribution</h4>
-                    <p>I organized existing AI skills into a toolkit with a shared starting point. Users can run a single skill or follow a preset sequence of tasks.</p>
+                    <p>I organized existing AI skills into a toolkit with a shared menu. For example, a user can start with a paper, generate reading notes linked to passages in the text, then use those notes to prepare presentation slides.</p>
                     <p>The original authors retain credit for their skills. Some components are restricted to noncommercial use.</p>
                 </aside>
             </article>

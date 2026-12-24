@@ -5,9 +5,9 @@ A static, multi-page academic website built with HTML and CSS for GitHub Pages. 
 ## Pages
 
 - `index.html`: profile image, identity, and introduction.
-- `academics.html`: education, coursework, guided study and independent reading.
+- `academics.html`: education, selected coursework, discussions with a PhD student and independent reading.
 - `interests.html`: personal hobbies.
-- `research.html`: developing research interests, summer research plans and projects.
+- `research.html`: developing research interests, confirmed summer 2027 research at Shanghai Jiao Tong University and projects.
 - `projects.html`: redirect to the Projects section of Research for existing links.
 - `cv.html`: view or download the one-page academic CV.
 - `contact.html`: university email and existing GitHub profile.
